@@ -1,0 +1,37 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    background: rgb(119, 176, 203);
+}
+
+header{
+    background: rgb(160, 37, 160);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav{
+    background: turquoise;
+    padding: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+main{
+    padding: 20px;
+    background: rgb(197, 222, 252);
+}
+article{
+    background: teal;
+    padding: 15px;
+    border-radius: 10px;
+    border: dashed 3px white;
+}
+img{
+    width: 200px;
+    border-radius: 10px;
+}
